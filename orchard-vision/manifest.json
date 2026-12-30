@@ -1,0 +1,49 @@
+{
+  "sapota_fruit_size_classification": {
+    "url": "https://huggingface.co/datasets/Project-AgML/sapota_fruit_size_classification/resolve/cb66170185d3de2707507f29827ad05bc9479e59/data/train-00000-of-00001.parquet",
+    "dataset": "sapota_fruit_size_classification",
+    "timestamp": "2026-12-30T14:18:56.958615+00:00",
+    "seconds": 2.168264799984172,
+    "code_sha256": "d2b93e8c91996211d03bce8aaa6021e72d4ba148d0bb9ff9cda768490a0cbeda",
+    "input_sha256": "0468a221cacf5d1a08a94d1802dc111ceeb6195e501a0f173a5069fc460fcdb8",
+    "predictions_sha256": "563ba67bb9c3296b4e577a0a137a350c6907a7efb4409ac689d6917b3bec2e70",
+    "metrics": {
+      "f1": 0.535638,
+      "precision": 0.683278,
+      "recall": 0.628566,
+      "skipped_samples": 0
+    }
+  },
+  "BananaImageBD_ripeness_classification": {
+    "url": "https://huggingface.co/datasets/Project-AgML/BananaImageBD_ripeness_classification/resolve/1d10118219d0366851c26e35787e21a31a59fbdb/raw/train-00000-of-00001.parquet",
+    "dataset": "BananaImageBD_ripeness_classification",
+    "timestamp": "2026-12-30T14:18:57.433215+00:00",
+    "seconds": 0.45612289998098277,
+    "code_sha256": "d2b93e8c91996211d03bce8aaa6021e72d4ba148d0bb9ff9cda768490a0cbeda",
+    "input_sha256": "5c48537f0e1adc41783fc7f5cf8f4d7da191c89613dd6a5e11c64c220577130b",
+    "predictions_sha256": "32e6f5c80df511afee0c941c88619d692dcce19ffb0a2f90c138cdf0fc2cfdeb",
+    "metrics": {
+      "f1": 0.78383,
+      "precision": 0.841864,
+      "recall": 0.781115,
+      "skipped_samples": 0
+    }
+  },
+  "almond_bloom_2023": {
+    "url": "https://huggingface.co/datasets/Project-AgML/almond_bloom_2023/resolve/0a5f9280219037a8ae1cf13bbb4bde82cbba0076/data/train-00000-of-00001.parquet",
+    "dataset": "almond_bloom_2023",
+    "timestamp": "2026-12-30T14:19:01.642038+00:00",
+    "seconds": 4.197864200017648,
+    "code_sha256": "d2b93e8c91996211d03bce8aaa6021e72d4ba148d0bb9ff9cda768490a0cbeda",
+    "input_sha256": "3effcbdf8a17788f582dbe6a8a3c2cd2b93ea7df341dec81f19962666676ca5e",
+    "predictions_sha256": "e876c90722e6cfe331db9deca1f612d75ab465aa4a71e09a9c564e867ae21e50",
+    "metrics": {
+      "precision_at_iou50": 0.220501,
+      "recall_at_iou50": 0.458173,
+      "f1_at_iou50": 0.29772,
+      "true_positives": 4995,
+      "false_positives": 17658,
+      "false_negatives": 5907
+    }
+  }
+}
